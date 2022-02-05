@@ -45,7 +45,7 @@ remember to save (ctrl-O) and exit (ctrl-X)
 `crontab -l`  
 your line shoud be there.
 
-## Changing boocli.sh parameters to match with your soundcard
+## Changing boocli.sh parameters to match your soundcard
 boocli.sh is launched at startup, and runs jackd2, a2jmidid and boocli.  
 But you need to configure jackd2 so it matches your hardware (your soundcard!).  
 Type:  
@@ -66,5 +66,5 @@ You can change the following to match your own setup:
 * **--period 256**: this value is the number of samples (or frames) per Jack callback. could be 16, 32, 64, 128, 256, 512, 1024, 2048, 4096. The lower it is, the better it is, as latency will be low. But if the value is too low, this will require too much hardware performance and might create XRUNs (leading to audible cracks in your loops). 256 is an acceptable value for my RPI 3B, 128 works fine on my RPI 4B.  
 
 I would recommend not to change the other parameters (other than the ones above).  
- 
- 
+Once this is done, you can reboot your headless PI, everything should work fine... but you may require editing boocli.cfg to match your midi devices; please see next section.  
+`sudo reboot now`  
