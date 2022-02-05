@@ -1,3 +1,3 @@
-## Required hardware
+# Required hardware
 
-blabla
+My own hardware is the following:
