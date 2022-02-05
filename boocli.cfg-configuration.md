@@ -16,3 +16,42 @@ If you configure this part properly, boocli will make all the connections with t
 * midi_in: midi input of boocli: you should connect this to the midi output of your surface control midi device (ie. you UI device). Every time a key is pressed on your UI device, the corresponding midi message is output and sent to the midi_in port of boocli.
 * midi_out: midi output of boocli: you should connect this to the midi input of your surface control midi device (ie. you UI device). Every time boocli needs to light a led to indicate its processing, boocli outputs the corresponding midi message through its midi_out port.
 
+example:
+
+    connections =
+    {
+	input = ( { server  = "system:capture_1";
+		    client = "boocli.a:input_1";},
+		  { server  = "system:capture_2";
+		    client = "boocli.a:input_2";}
+		);
+
+	output = ( { server = "boocli.a:output_1";
+		     client  = "system:playback_1";},
+		   { server = "boocli.a:output_2";
+		     client  = "system:playback_2";}
+		 );
+
+	midi_clock = ( { server  = "a2j:Circuit (capture): Circuit MIDI 1";
+			 client = "boocli.a:midi_clock_1";}
+		     );
+
+	midi_input = ( { server  = "a2j:Launchpad Mini (capture): Launchpad Mini MIDI 1";
+			 client = "boocli.a:midi_input_1";}
+		     );
+
+	midi_output = ( { server  = "boocli.a:midi_output_1";
+			  client = "a2j:Launchpad Mini (playback): Launchpad Mini MIDI 1";}
+		      );
+    };
+
+
+# controls
+## tracks
+tracks lists all the midi messages for the keypress of your UI device. Each keypress correspond to a boocli functionality.
+Most of the time, keypress are sent by UI devices as midi NOTE_ON (0x90 kk vv) where kk is the key number and vv the velocity. Note that velocity vv should not be mentioned in boocli.cfg.
+
+tracks are sorted by track number, and for each track, are the keypress midi messages for the different functions for that track. 
+example:
+
+
