@@ -63,7 +63,8 @@ You can change the following to match your own setup:
 * **--port-max 20**: I have limited the number of jack ports to 20 to save memory. Increase if you require more ports.  
 * **--device hw:1**: instead of 1, put the card number retrieved from the `aplay -l`
 * **--rate 48000**: sample rate; although you can change it, I would recommend to keep it to that value
-* **--period 256**: this value is the number of samples (or frames) per Jack callback. could be 16, 32, 64, 128, 256, 1024, 2048, 4096. The lower it is, the better it is, as latency will be low. But if the value is too low, this will require too much hardware performance and might create XRUNs (leading to audible cracks in your loops). 256 is an acceptable value for my RPI 3B, 128 works fine on my RPI 4B. 
+* **--period 256**: this value is the number of samples (or frames) per Jack callback. could be 16, 32, 64, 128, 256, 512, 1024, 2048, 4096. The lower it is, the better it is, as latency will be low. But if the value is too low, this will require too much hardware performance and might create XRUNs (leading to audible cracks in your loops). 256 is an acceptable value for my RPI 3B, 128 works fine on my RPI 4B.  
+
 I would recommend not to change the other parameters (other than the ones above).  
  
  
