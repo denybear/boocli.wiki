@@ -47,6 +47,8 @@ example:
 
 
 ## controls
+controls concern all the UI related to tracks.  
+
 ### tracks
 tracks lists all the midi messages for the keypress of your UI device. Each keypress corresponds to a boocli functionality.
 Most of the time, keypress are sent by UI devices as midi NOTE_ON (0x90 kk vv) where kk is the key number and vv the velocity. Note that velocity vv should not be mentioned in boocli.cfg.
@@ -110,9 +112,44 @@ Note that **time** is a bit particular: time for led_pending_on corresponds to l
 
 
 ## bars
+bars concern all the UI related to bars.  
+
 ### rows
+rows lists all the midi messages for the keypress of your UI device defining the number of bars to be recorded.  
+Most of the time, keypress are sent by UI devices as midi NOTE_ON (0x90 kk vv) where kk is the key number and vv the velocity. Note that velocity vv should not be mentioned in boocli.cfg.
+
+rows are sorted by row number, and for each row, are the keypress midi messages for the different number of bars to be recorded.  
+
+example:  
+
+	rows  = (
+			// row 1
+			{	bar1	= (0x90, 0x60);
+				bar2	= (0x90, 0x61);
+				bar3    = (0x90, 0x62);
+				bar4    = (0x90, 0x63);
+				bar5    = (0x90, 0x64);
+				bar6    = (0x90, 0x65);
+				bar7    = (0x90, 0x66);
+				bar8    = (0x90, 0x67);}
+		 );
+
+
 ### led_on, led_off
+rows lists all the midi messages for lighting the leds of your UI device (lighting of bar keys, which represent the number of bars to be recorded). Most of the time, led lightings are sent to UI devices as midi NOTE_ON (0x90 kk vv) where kk is the key number and vv the velocity. Note that velocity vv usually correspond to color and dim of leds.  
+led_off works the same as led_on.  
 
+example:  
 
-
+	led_on  = (
+			// row 1
+			{	bar1	= (0x90, 0x60, 0x3E);
+				bar2	= (0x90, 0x61, 0x3E);
+				bar3    = (0x90, 0x62, 0x3E);
+				bar4    = (0x90, 0x63, 0x3E);
+				bar5    = (0x90, 0x64, 0x3E);
+				bar6    = (0x90, 0x65, 0x3E);
+				bar7    = (0x90, 0x66, 0x3E);
+				bar8    = (0x90, 0x67, 0x3E);}
+		   );
 
