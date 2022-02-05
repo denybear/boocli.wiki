@@ -46,8 +46,8 @@ example:
     };
 
 
-# controls
-## tracks
+## controls
+### tracks
 tracks lists all the midi messages for the keypress of your UI device. Each keypress correspond to a boocli functionality.
 Most of the time, keypress are sent by UI devices as midi NOTE_ON (0x90 kk vv) where kk is the key number and vv the velocity. Note that velocity vv should not be mentioned in boocli.cfg.
 
