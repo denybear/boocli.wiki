@@ -29,4 +29,18 @@ Once you have worked the boocli.cfg config file, you are good to go and will nev
 
 Hope you'll like it!
 
-Do not hesitate to comment or contribute!
+Do not hesitate to comment or contribute!  
+
+
+# Main functionalities
+Here are the main functionalities of boocli:  
+* 6 tracks looper  
+* 2 modes : BBT (bar-beat-tick), ie. sync'ed with bars and beats defined by midi clock, and free   
+* changeable time signature: usual 4/4 but also 2/2, 2/4, 3/4, 6/8, 9/8, 12/8, 5/4  
+* mute and solo functions  
+* adjustable volume (-, +) from 0% to 100% by increments of 10%  
+* play and record available in BBT and free modes. In BBT, play and record start and stop with the next bar  
+* delete function to clear a record, available in BBT and free modes  
+* ability to record upto 5 minutes loops, or a pre-defined number of bar (1 to 16)  
+* user interface fully controlled through midi control surface  
+ 
