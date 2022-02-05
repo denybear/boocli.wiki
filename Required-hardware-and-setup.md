@@ -50,7 +50,7 @@ then add the following line at the end of the crontab table:
 
 	@reboot sh /home/pi/boocli/boocli.sh`  
 
-remember to save (ctrl-O) and exit (ctrl-X)  
+remember to save (ctrl-O) and exit (ctrl-X).  
 
 8. Just to make sure you did not mess with crontab, check what you have done  
 
@@ -87,4 +87,5 @@ You can change the following to match your own setup:
 I would recommend not to change the other parameters (other than the ones above).  
 Once this is done, you can reboot your headless PI, everything should work fine... but you may require editing boocli.cfg to match your midi devices; please see next section.  
   
-		sudo reboot now
+	sudo reboot now
+
