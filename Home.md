@@ -41,8 +41,6 @@ Here are the main functionalities of boocli:
 * user interface fully controlled through midi control surface  
 
 # Going further
-Explore the rest of the wiki to learn more about boocli:
-* command line usage
-* hardware and software setup
-* 
-* developers notes, if you are interested in developement
+Explore the rest of the wiki to learn more about boocli!  
+Do not hesitate to check developer notes if you want to participate to improvement of boocli.  
+
