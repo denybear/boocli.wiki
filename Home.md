@@ -39,4 +39,10 @@ Here are the main functionalities of boocli:
 * delete function to clear a record, available in BBT and free modes  
 * ability to record upto 5 minutes loops, or a pre-defined number of bar (1 to 16)  
 * user interface fully controlled through midi control surface  
- 
+
+# Going further
+Explore the rest of the wiki to learn more about boocli:
+* command line usage
+* hardware and software setup
+* 
+* developers notes, if you are interested in developement
