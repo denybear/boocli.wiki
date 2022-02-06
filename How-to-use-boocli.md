@@ -2,21 +2,49 @@ This page explains how to use boocli with a Novation Launchpad Mini as UI device
 A video demonstration of boocli can be viewed here:  
 
 # Key layout
+Key layout of boocli for my Novation Launchpad Mini is shown below. There are 3 main zones:  
+* tracks: 6 rows, each representing a track. Each "key" (well, pad) corresponds to a function that applies to the track
+* bars: 2 rows, indicating the number of bars to record. Each pad corresponding to a number of bar; as we have 16 pads, you can record upto 16 bars in that mode (and more if you don't use the bar mode)
+* time signature: 1 pad to change the time signature.  
 
 # Led Layout
+Led layout provides you with a visual feedback of boocli's execution. Color and dimming are important here.  
+As for colors:  
+* bar are colored in yellow
+* time signature is either strong green (new bar), or soft red (new beat)
+* record and delete, as writing functions, are red
+* play is green
+* the rest of the functions are amber  
+
+As for dimming:
+* led off: function is non-operating
+* led on (strong dimming): function is operating
+* led pending on or pending off (soft dimming): function is about to start or to stop  
 
 # Time signature
+This pad changes the time signature. Press this pad to go sequentially from 4/4 to 2/2, 2/4, 3/4, 6/8, 9/8, 12/8 and 5/4, then back to 4/4.  
+You can note how pressing the pad changes the succession of red an green lighting. Indeed, as time signature changes, the count of new beats (soft red) and new bars (strong green) changes.  
 
-# Mode
+If you are using a groovebox (like I do), you will note that at startup, time signature led indicating beats and bars is not in sync with the groovebox rhythm. This is normal, as boocli as no indication when the groovebox actually starts. To get everything in sync, press the "PLAY" button on your groovebox. This will send a midi message (0xFA) to boocli that will force resynchronization.  
+Also note that if you change tempo (BPM) on the groovebox, boocli should follow the new tempo!  
 
-# Record
+# Track functions
+## Mode
 
-# Play
 
-# Delete
 
-# Mute, Solo
+## Record
 
-# Volume +, Volume -
+## Play
+
+## Delete
+
+## Mute, Solo
+
+## Volume +, Volume -
+
+
+# Bar functions
+
 
 
