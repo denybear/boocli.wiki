@@ -56,10 +56,12 @@ Mute and Solo are available anytime, and are not BBT-dependant.
 Volume - and Volume + are available anytime, and are not BBT-dependant.  
 Volume is per track, by default it is 100%.  
 Pressing Volume - will decrease volume of 10%. Pressing Volume + increases volume of 10%.  
-When volume is at 100%, Volume + pad is lit. You cannot go above. By default, volume is 100%; this is why at start of boocli, Volume + pads are lit.  
-When volume is at 0%, Volume - pad is lit. You cannot go below.  
+* When volume is at 100%, Volume + pad is lit. You cannot go above. By default, volume is 100%; this is why at start of boocli, Volume + pads are lit.  
+* When volume is at 0%, Volume - pad is lit. You cannot go below.  
 
 # Bar functions
-
-
+Bars are only used for recording. This defines the number of bars the recording should be.  
+To set a number of bar, just press the corresponding pad (it will switch on to yellow). Top row corresponds to 1 to 8 bars, bottom row to 9 to 16 bars.  
+To unset a number of bar, just press the pad once again, if should switch off.  
+If no bar number is set, then recording shall be stopped by pressing RECORD pad.  
 
