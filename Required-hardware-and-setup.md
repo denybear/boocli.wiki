@@ -91,8 +91,8 @@ Once this is done, you can reboot your headless PI, everything should work fine.
 
 
 ## Non-headless installation
-Of course, if you don't want an headless install, boocli works fine as well.
-On my side, I have configured qjackctl so a2jmidid is launched automatically.
-I won't go into details on the installation / configuration, I am just sharing my qjackctl setup and graph (assuming qjackctl and boocli are running; note that boocli should be started after qjackctl).
+Of course, if you don't want an headless install, boocli works fine as well.  
+On my side, I have configured qjackctl so a2jmidid is launched automatically.  
+I won't go into details on the installation / configuration, I am just sharing my qjackctl setup and graph (assuming qjackctl and boocli are running; note that boocli should be started after qjackctl).  
 
 
