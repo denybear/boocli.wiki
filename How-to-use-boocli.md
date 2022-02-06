@@ -30,19 +30,34 @@ Also note that if you change tempo (BPM) on the groovebox, boocli should follow 
 
 # Track functions
 ## Mode
-
-
+2 modes are possible:  
+* BBT (bar-beat-tick) mode, when mode led is OFF: in this mode, record, play and delete are controlled by change of bars. Said differently, if you press RECORD at a point in time, record will actually start only at the next change of bar. Same for PLAY and DELETE. Similarly, when recording, pressing RECORD key will stop the recording at the next change of bar. All this in sync with the midi clock of the groovebox.  
+* free mode, when led is ON: like any standard looper, you start and end your playing and recording whenever you want, without any sync with the midi clock.  
 
 ## Record
+Record benefits from mode parameter described previously.  
+In BBT mode, pressing RECORD will trigger a record-pending event, and led will be soft red. Record is pending the next bar change. When bar change occurs, led turns to strong red and record actually starts.  
+To stop recording, there are 2 possibilities:
+* Either no number of bars has been selected: recording carries on until RECORD key is pressed again. Note that in BBT mode, pressing RECORD again will stop the recording at the next bar change  
+* Or a number of bars to be recorded has been selected in the "bar" zone of the UI (midi control surface): in BBT mode, RECORD will stop automatically when the right number of bars is reached  
 
 ## Play
+Play benefits from mode parameter described previously.  
+In BBT mode, pressing PLAY will trigger a record-pending event, and led will be soft green. Play is pending the next bar change. When bar change occurs, led turns to strong green and play actually starts.  
+To stop playing: playing carries on and automatically loops until PLAY key is pressed again. Note that in BBT mode, pressing PLAY again will stop the playing at the next bar change.  
 
 ## Delete
+Delete erases a full track. It works in both free and BBT modes.   
 
 ## Mute, Solo
+Mute and Solo are available anytime, and are not BBT-dependant.  
 
-## Volume +, Volume -
-
+## Volume -, Volume +
+Volume - and Volume + are available anytime, and are not BBT-dependant.  
+Volume is per track, by default it is 100%.  
+Pressing Volume - will decrease volume of 10%. Pressing Volume + increases volume of 10%.  
+When volume is at 100%, Volume + pad is lit. You cannot go above. By default, volume is 100%; this is why at start of boocli, Volume + pads are lit.  
+When volume is at 0%, Volume - pad is lit. You cannot go below.  
 
 # Bar functions
 
