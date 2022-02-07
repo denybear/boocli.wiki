@@ -7,6 +7,8 @@ Key layout of boocli for my Novation Launchpad Mini is shown below. There are 3 
 * bars: 2 rows, indicating the number of bars to record. Each pad corresponding to a number of bar; as we have 16 pads, you can record upto 16 bars in that mode (and more if you don't use the bar mode)
 * time signature: 1 pad to change the time signature.  
 
+![](https://github.com/denybear/boocli/blob/main/pictures/picture1.png)
+
 # Led Layout
 Led layout provides you with a visual feedback of boocli's execution. Color and dimming are important here.  
 As for colors:  
