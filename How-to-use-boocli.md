@@ -18,6 +18,8 @@ As for colors:
 * play is green
 * the rest of the functions are amber  
 
+![](https://github.com/denybear/boocli/blob/main/pictures/picture19.png)
+
 As for dimming:
 * led off: function is non-operating
 * led on (strong dimming): function is operating
