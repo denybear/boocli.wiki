@@ -11,9 +11,12 @@ Similarly, any USB soundcard will work; any groovebox, provided it has a MIDI CL
 
 Diagram of the setup:
 
+![](https://github.com/denybear/boocli/blob/main/pictures/picture20.png)
 
+  
 For those who want to know what are the logical connections:
 
+![](https://github.com/denybear/boocli/blob/main/pictures/picture21.png)
 
 # Setup
 ## Installing OS and software
