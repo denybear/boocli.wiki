@@ -95,20 +95,23 @@ Volume - and Volume + are available anytime, and are not BBT-dependant.
 Volume is per track, by default it is 100%.  
 Pressing Volume - will decrease volume of 10%. Pressing Volume + increases volume of 10%.  
 * When volume is at 100%, Volume + pad is lit. You cannot go above.  
-![](https://github.com/denybear/boocli/blob/main/pictures/picture12.png)
-By default, volume is 100%; this is why at start of boocli, Volume + pads are lit.  
-![](https://github.com/denybear/boocli/blob/main/pictures/picture2.png)
+![](https://github.com/denybear/boocli/blob/main/pictures/picture12.png)  
+  
+By default, volume is 100%; this is why at start of boocli, Volume + pads are lit.   
+![](https://github.com/denybear/boocli/blob/main/pictures/picture2.png)  
+  
 * When volume is at 0%, Volume - pad is lit. You cannot go below.  
 ![](https://github.com/denybear/boocli/blob/main/pictures/picture11.png)
 
 
 # Bar functions
 Bars are only used for recording. This defines the number of bars the recording should be.  
-To set a number of bar, just press the corresponding pad (it will switch on to yellow). Top row corresponds to 1 to 8 bars, bottom row to 9 to 16 bars.  
+To set a number of bar, just press the corresponding pad (it will switch on to yellow). Top row corresponds to 1 to 8 bars, bottom row to 9 to 16 bars.   
 Below: record 4 bars:  
-![](https://github.com/denybear/boocli/blob/main/pictures/picture16.png)
+![](https://github.com/denybear/boocli/blob/main/pictures/picture16.png)  
+  
 Below: record 14 bars:  
-![](https://github.com/denybear/boocli/blob/main/pictures/picture17.png)
+![](https://github.com/denybear/boocli/blob/main/pictures/picture17.png)  
 
 To unset a number of bar, just press the pad once again, if should switch off.  
 If no bar number is set, then recording shall be stopped by pressing RECORD pad.  
