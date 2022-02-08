@@ -1,4 +1,6 @@
 # Project files
+Development has been done on a Raspberry PI (P400), using GEANY as an IDE. Geany project file is provided in the "code" section of Github.  
+
 ## cfg folder
 contains .cfg files that are used by boocli to connect to Jack and to support UI device. These files are provided as examples:  
 * boocli.boocliUI.cfg: cfg file for use with test boocliUI python program
