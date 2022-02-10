@@ -63,6 +63,7 @@ Record is pending the next bar change. When bar change occurs, led turns to stro
 To stop recording, there are 2 possibilities:
 * Either no number of bars has been selected: recording carries on until RECORD key is pressed again. Note that in BBT mode, pressing RECORD again will stop the recording at the next bar change  
 * Or a number of bars to be recorded has been selected in the "bar" zone of the UI (midi control surface): in BBT mode, RECORD will stop automatically when the right number of bars is reached  
+Note that when Record stops, Play is enabled automatically!  
 
 ## Play
 Play benefits from mode parameter described previously.  
