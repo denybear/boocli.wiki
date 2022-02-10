@@ -109,7 +109,7 @@ In most cases, it's unnecessary. Turn it off by running this command:
         sudo update-rc.d dphys-swapfile remove
         sudo apt purge dphys-swapfile -y
 
-4. Disable Bluetooth Module (and potentially Wifi)  
+4. Disable Bluetooth Module  
 
         sudo nano /boot/config.txt  
 
