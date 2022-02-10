@@ -101,14 +101,7 @@ Once this is done, you can reboot your headless PI, everything should work fine.
 
 Go to Performance Options -> GPU Memory and set this value to the minimum (16).  
 
-3. Disable HDMI
-Turn it off by doing:
-
-        /usr/bin/tvservice -o  
-
-If you want this to be applied also at boot time, add this command to the end of you /etc/rc.local (before the line “exit 0”).  
-
-4. Turn off SWAP
+3. Turn off SWAP
 In most cases, it's unnecessary. Turn it off by running this command:  
 
         sudo dphys-swapfile swapoff
@@ -116,33 +109,16 @@ In most cases, it's unnecessary. Turn it off by running this command:
         sudo update-rc.d dphys-swapfile remove
         sudo apt purge dphys-swapfile -y
 
-5. Disable Bluetooth Module (and potentially Wifi)  
+4. Disable Bluetooth Module (and potentially Wifi)  
 
         sudo nano /boot/config.txt  
 
 and append at the end:  
 
     dtoverlay=disable-bt
-    dtoverlay=pi3-disable-wifi
-    dtoverlay=pi3-disable-bt
-
-Turn off and remove related redundant services:  
-
-    sudo systemctl disable wpa_supplicant bluetooth hciuart rpi-display-backlight && sudo apt remove pi-bluetooth
-
-Now disable the related kernel modules. Edit "raspi-blacklist.conf" file:  
-
-    sudo nano /etc/modprobe.d/raspi-blacklist.conf
-
-Add these lines to this file:
-
-    blacklist bluetooth
-    blacklist ecdh_generic
-    blacklist rfcomm
-    blacklist rfkill
 
 Reboot your Raspberry Pi to apply these changes.
-6. Do not turn on the TV when the Raspberry Pi restarting  
+5. Do not turn on the TV when the Raspberry Pi restarting  
 
     sudo nano /boot/config.txt
 
@@ -150,7 +126,7 @@ and append at the end:
 
     hdmi_ignore_cec_init=1
 
-7. Use Ramdisk for /tmp
+6. Use Ramdisk for /tmp
 This trick is helpful to extend the SD Card life. To activate, simply run these below commands:  
 
         sudo cp /usr/share/systemd/tmp.mount /etc/systemd/system/tmp.mount
