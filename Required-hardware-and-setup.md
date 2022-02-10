@@ -136,7 +136,7 @@ This trick is helpful to extend the SD Card life. To activate, simply run these 
 
 You can verify it with this command:  
 
-    run df  
+    df  
 
 
 ## Non-headless installation
