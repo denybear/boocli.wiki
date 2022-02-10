@@ -97,9 +97,9 @@ Once this is done, you can reboot your headless PI, everything should work fine.
 1. Use correct input power and Class 10 SD card
 2. Reduce GPU RAM  
 
-    sudo raspi-config
+        sudo raspi-config
 
-Go to Advanced Options -> Memory Split and set this value to the minimum (16).  
+Go to Performance Options -> GPU Memory and set this value to the minimum (16).  
 
 3. Disable HDMI
 Turn it off by doing:
