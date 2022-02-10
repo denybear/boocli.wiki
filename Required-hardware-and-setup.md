@@ -144,6 +144,7 @@ Of course, if you don't want an headless install, boocli works fine as well.
 On my side, I have configured qjackctl so a2jmidid is launched automatically.  
 I won't go into details on the installation / configuration, I am just sharing my qjackctl setup and graph (assuming qjackctl and boocli are running; note that boocli should be started after qjackctl).  
 
+![](https://github.com/denybear/boocli/blob/main/pictures/picture22.png)
 ![](https://github.com/denybear/boocli/blob/main/pictures/picture23.png)
 ![](https://github.com/denybear/boocli/blob/main/pictures/picture24.png)
 
