@@ -44,6 +44,8 @@ example:
 			  client = "a2j:Launchpad Mini (playback): Launchpad Mini MIDI 1";}
 		      );
     };
+  
+![](https://github.com/denybear/boocli/blob/main/pictures/picture22.png)
 
 
 ## controls
