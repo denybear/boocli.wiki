@@ -117,10 +117,11 @@ and append at the end:
 
     dtoverlay=disable-bt
 
-Reboot your Raspberry Pi to apply these changes.
+Reboot your Raspberry Pi to apply these changes.  
+
 5. Do not turn on the TV when the Raspberry Pi restarting  
 
-    sudo nano /boot/config.txt
+        sudo nano /boot/config.txt
 
 and append at the end:  
 
