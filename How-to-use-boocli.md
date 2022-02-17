@@ -1,5 +1,5 @@
 This page explains how to use boocli with a Novation Launchpad Mini as UI device.  
-A video demonstration of boocli can be viewed here:  
+A video demonstration of boocli can be viewed here:  [Youtube boocli demo](https://youtu.be/AFizSj3k2YI)
 
 # Key layout
 Key layout of boocli for my Novation Launchpad Mini is shown below. There are 3 main zones:  
