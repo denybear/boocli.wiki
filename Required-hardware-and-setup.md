@@ -79,6 +79,7 @@ edit boocli.sh to match your soundcard:
 	nano boocli.sh
 
 focus on the line:  
+   
 	jackd --realtime --realtime-priority 70 --port-max 20 --silent -d alsa --device hw:1 --nperiods 3 --rate 48000 --period 256 &  
 
 You can change the following to match your own setup:  
