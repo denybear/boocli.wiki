@@ -34,7 +34,7 @@ You need to do some setup to benefit from boocli:
 
 		sudo apt install jackd2  
 		sudo apt install a2jmidid  
-		sudo apt libconfig9
+		sudo apt install libconfig9
 
 
 5. Create a boocli directory under /home/pi  
