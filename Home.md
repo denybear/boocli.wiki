@@ -33,6 +33,7 @@ Here are the main functionalities of boocli:
 * 2 modes : BBT (bar-beat-tick), ie. sync'ed with bars and beats defined by midi clock, and free   
 * changeable time signature: usual 4/4 but also 2/2, 2/4, 3/4, 6/8, 9/8, 12/8, 5/4  
 * synchronization between midi clock and internal BBT of boocli done by pressing "Start" (midi start 0xFA message) on midi clock device  
+* load and save functions  
 * mute and solo functions  
 * adjustable volume (-, +) from 0% to 100% by increments of 10%  
 * play and record available in BBT and free modes. In BBT, play and record start and stop with the next bar  
