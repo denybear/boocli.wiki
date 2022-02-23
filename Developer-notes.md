@@ -11,6 +11,8 @@ contains pictures for this wiki.
 contains sources, includes and makefile.  
 * config.c: functions to read config (cfg) file and set the internal structures according to the configuration described in .cfg file
 * config.h: prototypes for config.c
+* disk.c: functions to load/save loops
+* disk.h: prototypes for disk.c
 * globals.h: prototypes of global variables
 * led.c: functions to light on/off the leds of the hardware UI (midi control surface)
 * led.h: prototypes for led.c
@@ -35,7 +37,7 @@ From a general functioning perspective:
 * the rest of the functions are really used as a support for process ()  
   
   
-process () is called automatically every time Jack has received "--period" samples (called _frames_ in Jack language). On my RPI 3B, I have set --period to 256, that is process is called every time 256 samples (or frames) have been received.  
+process () is called automatically every time Jack has received "--period" samples (called _frames_ in Jack language). On my RPI 3B, I have set --period to 64, that is process is called every time 64 samples (or frames) have been received.  
 process () does 3 things sequentially:
 * process incoming midi messages (or events): first midi-in events coming from UI: these correspond to functions that should be activated/deactivated; and then midi clock messages that are used to be in sync with the main external clock (24 clock messages every quarter note, so 96 clock messages every bar)
 * process outgoing midi messages, ie. send midi messages to UI to switch on/off leds of the pads
