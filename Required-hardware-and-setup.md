@@ -80,13 +80,13 @@ edit boocli.sh to match your soundcard:
 
 focus on the line:  
    
-	jackd --realtime --realtime-priority 70 --port-max 20 --silent -d alsa --device hw:1 --nperiods 3 --rate 48000 --period 256 &  
+	jackd --realtime --realtime-priority 70 --port-max 20 --silent -d alsa --device hw:1 --nperiods 3 --rate 48000 --period 64 &  
 
 You can change the following to match your own setup:  
 * **--port-max 20**: I have limited the number of jack ports to 20 to save memory. Increase if you require more ports.  
 * **--device hw:1**: instead of 1, put the card number retrieved from the `aplay -l`
 * **--rate 48000**: sample rate; although you can change it, I would recommend to keep it to that value
-* **--period 256**: this value is the number of samples (or frames) per Jack callback. could be 16, 32, 64, 128, 256, 512, 1024, 2048, 4096. The lower it is, the better it is, as latency will be low. But if the value is too low, this will require too much hardware performance and might create XRUNs (leading to audible cracks in your loops). I have put 256 here to avoid any XRUNs. However, 128 works fine on my RPI 4B (with graphic UI), and my headless RPI 3B is set to 64: almost no latency and it works quite well on either 32-bit or 64-bit PI OS.  
+* **--period 64**: this value is the number of samples (or frames) per Jack callback. could be 16, 32, 64, 128, 256, 512, 1024, 2048, 4096. The lower it is, the better it is, as latency will be low. But if the value is too low, this will require too much hardware performance and might create XRUNs (leading to audible cracks in your loops). 64 works fine on my RPI 4B (with graphic UI and 64-bit PI OS), and my headless RPI 3B is also set to 64: almost no latency and it works quite well on either 32-bit or 64-bit PI OS.  
 
 I would recommend not to change the other parameters (other than the ones above).  
 Once this is done, you can reboot your headless PI, everything should work fine... but you may require editing boocli.cfg to match your midi devices; please see next section.  
