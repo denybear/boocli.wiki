@@ -62,6 +62,8 @@ example:
 			// track 1
 			// only time signature of track 1 works
 			{	time	= (0x90, 0x08);
+				load    = (0x90, 0x18);
+				save    = (0x90, 0x28);
 				play    = (0x90, 0x00);
 				record  = (0x90, 0x01);
 				mute    = (0x90, 0x02);
@@ -73,6 +75,7 @@ example:
 		  );  
 
 Note that **time** is a bit particular: time corresponds to the time signature key, and only track 1 setting applies. **Time** parameter of track 2, etc... is ignored.  
+This is similar with **load** and **save**: only track 1 settings apply.  
 
 ### led_on
 tracks lists all the midi messages for lighting the leds of your UI device. Most of the time, led lightings are sent to UI devices as midi NOTE_ON (0x90 kk vv) where kk is the key number and vv the velocity. Note that velocity vv usually correspond to color and dim of leds.
@@ -80,6 +83,8 @@ tracks lists all the midi messages for lighting the leds of your UI device. Most
 	led_on  = (
 			// track 1
 			{	time	= (0x90, 0x08, 0x3C);
+				load    = (0x90, 0x18, 0x3C);
+				save    = (0x90, 0x28, 0x0F);
 				play    = (0x90, 0x00, 0x3C);
 				record  = (0x90, 0x01, 0x0F);
 				mute    = (0x90, 0x02, 0x3F);
