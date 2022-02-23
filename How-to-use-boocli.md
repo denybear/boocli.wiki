@@ -5,7 +5,9 @@ A video demonstration of boocli can be viewed here:  [Youtube boocli demo](https
 Key layout of boocli for my Novation Launchpad Mini is shown below. There are 3 main zones:  
 * tracks: 6 rows, each representing a track. Each "key" (well, pad) corresponds to a function that applies to the track
 * bars: 2 rows, indicating the number of bars to record. Each pad corresponding to a number of bar; as we have 16 pads, you can record upto 16 bars in that mode (and more if you don't use the bar mode)
-* time signature: 1 pad to change the time signature.  
+* time signature: 1 pad to change the time signature.
+* load: 1 pad to load the loops from disk.
+* save: 1 pad to save the loops to disk.  
 
 ![](https://github.com/denybear/boocli/blob/main/pictures/picture1.png)
 
@@ -14,8 +16,8 @@ Led layout provides you with a visual feedback of boocli's execution. Color and 
 As for colors:  
 * bar are colored in yellow
 * time signature is either strong green (new bar), or soft red (new beat)
-* record and delete, as writing functions, are red
-* play is green
+* record, delete and save, as writing functions, are red
+* play and load are green
 * the rest of the functions are amber  
 
 ![](https://github.com/denybear/boocli/blob/main/pictures/picture19.png)
@@ -38,6 +40,12 @@ You can note how pressing the pad changes the succession of red an green lightin
 
 If you are using a groovebox (like I do), you will note that at startup, time signature led indicating beats and bars is not in sync with the groovebox rhythm. This is normal, as boocli as no indication when the groovebox actually starts. To get everything in sync, press the "PLAY" button on your groovebox. This will send a midi message (0xFA) to boocli that will force resynchronization.  
 Also note that if you change tempo (BPM) on the groovebox, boocli should follow the new tempo!  
+
+# Load
+This pad allows to load loops from the disk (from a file called boocli.sav). Pressing this pad anytime will load previously saved tracks. This means the current tracks are overwritten by saved tracks. If a saved track does not exist (because it was empty when saved), then current track is kept (not overwritten). Pad turns strong green to indicate loading in progress.  
+
+# Save
+This pad allows to save loops on the disk (in a file called boocli.sav). Pressing this pad anytime will save the active, ie. non-empty tracks. Pad turns strong red to indicate saving in progress.  
 
 # Track functions
 ## Mode
