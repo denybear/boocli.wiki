@@ -92,7 +92,7 @@ You can change the following to match your own setup:
 * **--rate 48000**: sample rate; although you can change it, I would recommend to keep it to that value
 * **--period 64**: this value is the number of samples (or frames) per Jack callback. could be 16, 32, 64, 128, 256, 512, 1024, 2048, 4096. The lower it is, the better it is, as latency will be low. But if the value is too low, this will require too much hardware performance and might create XRUNs (leading to audible cracks in your loops). 64 works fine on my RPI 4B (with graphic UI and 64-bit PI OS), and my headless RPI 3B is also set to 64: almost no latency and it works quite well on either 32-bit or 64-bit PI OS.  
 
-The issue with the above is that audio hardware device number changes at each boot. So you can use hardware name instead of hardware number (retrieved from from the `aplay -l`) for the `--device hw:` option. Below is an example with my io2 soundcard:  
+The issue with the above is that audio hardware device number changes at each boot, making the audio soundcard not recognized at times. To avoid this, you can use hardware name instead of hardware number (retrieved from the `aplay -l`) for the `--device hw:` option. Below is an example with my io2 soundcard; this works all the time:  
    
 	jackd --realtime --realtime-priority 70 --port-max 20 --silent -d alsa --device hw:io2 --nperiods 3 --rate 48000 --period 64 &  
 
